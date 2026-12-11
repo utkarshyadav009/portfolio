@@ -16,7 +16,8 @@
   "photo": "images/utkarsh-yadav.jpg",
   "lede": "I build generative AI that listens, talks back and draws, and I get it running in real time: on GPU clusters for live shows, and on an 8 GB robot.",
   "intro": [
-    "Most recently an AI/ML Researcher on CoSTAR at Abertay University. Before that, two years lecturing games and 3D at London Met."
+    "Most recently an AI/ML Researcher on CoSTAR at Abertay University. Before that, two years lecturing games and 3D at London Met.",
+    "My first paper, from my MSc thesis, has been accepted as a full paper at ECIR 2027."
   ],
   "now": "Looking for research engineering work in generative AI for creative technology.",
   "selected": [
@@ -223,7 +224,7 @@
           "label": "MSc, GPA 4.36"
         }
       ],
-      "notes": "The retrieval work is written up as a paper, “Hearing What You See: Efficient Audio-Visual Retrieval from Frozen Encoders”, under review at ECIR 2027. 155.9M trained parameters sit on 722.5M frozen ones. The paper is careful about its own claims: a residual adapter on ImageBind trained with the same clips closes most of the gap, and an audit found batch-dependent padding had inflated an earlier checkpoint by more than twenty points.",
+      "notes": "The retrieval work is written up as a paper, “Hearing What You See: Efficient Audio-Visual Retrieval from Frozen Encoders”, accepted as a full paper at ECIR 2027 (CORE A; 51 of 389 submissions). 155.9M trained parameters sit on 722.5M frozen ones. The paper is careful about its own claims: a residual adapter on ImageBind trained with the same clips closes most of the gap, and an audit found batch-dependent padding had inflated an earlier checkpoint by more than twenty points.",
       "stack": [
         "V-JEPA 2",
         "WavJEPA",
