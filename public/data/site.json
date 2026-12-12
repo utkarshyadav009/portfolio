@@ -154,14 +154,37 @@
           "url": "https://github.com/utkarshyadav009/speech-systems"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "src": "images/web/portfolio/Speech-Systems/speech-to-image-forest.jpg",
+          "alt": "Speech to image: a spoken description of a forest path becomes a FLUX picture, with earlier pictures in a strip below"
+        },
+        {
+          "src": "images/web/portfolio/Speech-Systems/speech-to-image-knight.jpg",
+          "alt": "\"A knight in shining armour\", drawn live while the performer is still talking"
+        },
+        {
+          "src": "images/web/portfolio/Speech-Systems/make-it-3d-knight.jpg",
+          "alt": "\"Make it 3D\": TRELLIS.2 turns the knight picture into a 3D model you can turn around"
+        },
+        {
+          "src": "images/web/portfolio/Speech-Systems/speech-to-image-castle.jpg",
+          "alt": "A castle on a hill, from a single spoken sentence"
+        }
+      ],
       "chapter": "costar",
       "icon": "sprout",
       "hook": "Say it on stage and watch it appear: picture, 3D, then a moving character.",
       "headline": {
         "value": "0.86 s",
         "label": "from speech to picture"
-      }
+      },
+      "video": {
+        "src": "media/speech-to-character.mp4",
+        "poster": "media/speech-to-character-poster.jpg",
+        "caption": "Speech to character, recorded live: each spoken description becomes a T-pose picture, then a 3D mesh, then a rigged character that can idle, walk, run, dance and jump. In this take the knight was ready about 7.5 s after the description."
+      },
+      "cardNote": "watch the demo"
     },
     {
       "id": "soran-labs",

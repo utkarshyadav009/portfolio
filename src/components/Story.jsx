@@ -13,7 +13,7 @@ export function StoryCard({ project: p, onOpen, tilt = 0 }) {
           <strong>{p.headline.value}</strong> {p.headline.label}
         </span>
       )}
-      <span className="story-more hand">read the story →</span>
+      <span className="story-more hand">{p.video ? "▶ watch the demo →" : "read the story →"}</span>
     </button>
   );
 }
@@ -27,6 +27,15 @@ export function StoryBody({ project: p }) {
       </p>
       <h3 id="dialog-title">{p.title}</h3>
       <p className="story-tagline">{p.tagline}</p>
+      {p.video && (
+        <figure className="story-video">
+          {/* Never autoplays: it has sound, and only loads when the story is opened */}
+          <video controls playsInline preload="metadata" poster={p.video.poster} width="1280" height="720">
+            <source src={p.video.src} type="video/mp4" />
+          </video>
+          {p.video.caption && <figcaption>{p.video.caption}</figcaption>}
+        </figure>
+      )}
       <p>{p.summary}</p>
       {p.results?.length > 0 && (
         <dl className="results">
@@ -42,7 +51,10 @@ export function StoryBody({ project: p }) {
       {p.images?.length > 0 && (
         <div className="story-images">
           {p.images.map((im) => (
-            <img key={im.src} src={im.src} alt={im.alt} loading="lazy" />
+            <figure key={im.src}>
+              <img src={im.src} alt={im.alt} loading="lazy" />
+              <figcaption>{im.alt}</figcaption>
+            </figure>
           ))}
         </div>
       )}

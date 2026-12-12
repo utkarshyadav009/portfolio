@@ -571,11 +571,25 @@ main > .section {
 .story-images figure {
   margin: 0;
 }
-.story-images figcaption {
+.story-images figcaption,
+.story-video figcaption {
   margin-top: var(--s1);
   font-size: 0.82rem;
   line-height: 1.35;
   color: var(--muted);
+}
+/* Demo video at the top of a story */
+.story-video {
+  margin: var(--s4) 0 var(--s5);
+}
+.story-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #111;
+  border: 2px solid var(--line);
+  border-radius: 10px;
 }
 /* Tall phone screenshots sit three across */
 .story-images.phones {
